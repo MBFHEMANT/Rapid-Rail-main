@@ -1,0 +1,178 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#03040a">
+  <title>For Khyati ✦</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+  <div class="cursor-glow" id="glow"></div>
+  <canvas id="particles"></canvas>
+
+  <audio id="music" src="song.mp3" loop preload="auto"></audio>
+
+  <button class="music-btn" id="musicBtn">♫ <span>Play music</span></button>
+
+  <main>
+
+    <!-- INTRO -->
+    <section class="hero">
+
+      <div class="eyebrow">A LITTLE SOMETHING FOR YOU</div>
+
+      <h1 class="hero-title">
+        Hey,<br>
+        <span>Khyati.</span>
+      </h1>
+
+      <p class="hero-subtitle">
+        Before you scroll away...<br>
+        I have something to say.
+      </p>
+
+      <button class="explore-btn" onclick="startStory()">
+        Let's talk <span>↓</span>
+      </button>
+
+      <div class="scroll-note">SCROLL TO CONTINUE</div>
+
+    </section>
+
+
+    <!-- CHAPTER 1 -->
+    <section class="chapter reveal">
+
+      <h2>So... about<br>that <span>incident.</span></h2>
+
+      <p>
+        are sunata huuu na tujhe gaaanaaaa bina once view keeeee
+      </p>
+
+      <div class="floating-emoji">✦</div>
+
+    </section>
+
+
+    <!-- CHAPTER 2 -->
+    <section class="chapter quote-section reveal">
+
+      <div class="chapter-no">02 / IMPORTANT QUESTION</div>
+
+      <div class="quote-mark">“</div>
+
+      <h2 class="big-quote">
+        तेरा नंबर डिलीट कर दूँगा तो बात किससे करूँगा?
+      </h2>
+
+      <div class="blue-line"></div>
+
+      <p>Think about it. It's a genuine logistical problem.</p>
+
+    </section>
+
+
+    <!-- PHOTO -->
+    <section class="photo-section reveal">
+
+      <div class="photo-frame">
+
+        <div class="photo-glow"></div>
+
+        <img src="photo.jpg" alt="Khyati" class="khyati-photo">
+
+      </div>
+
+    </section>
+
+
+    <!-- CHAPTER 3 -->
+    <section class="chapter reveal">
+
+      <div class="chapter-no">04 / THE REAL TALK</div>
+
+      <div class="message-card">
+
+        <h2 style="font-size: clamp(30px, 6vw, 48px);">
+          tujhe preshan ni krugaaa toh kise kruu tu hi bta
+        </h2>
+
+      </div>
+
+    </section>
+
+
+    <!-- FUNNY SECTION -->
+    <section class="fun-section reveal">
+
+      <div class="chapter-no">05 / OFFICIAL ANNOUNCEMENT</div>
+
+      <h2>Terms & Conditions</h2>
+
+      <div class="terms">
+
+        <p>✓ Ego temporarily suspended.</p>
+        <p>✓ Stupidity acknowledged.</p>
+        <p>✓ Apology officially submitted.</p>
+        <p>✓ Future arguments still permitted.</p>
+        <p>✓ Being annoying is still my birthright.</p>
+
+      </div>
+
+      <div class="stamp">
+        SORRY<br>
+        NOT SORRY<br>
+        ...OKAY SORRY.
+      </div>
+
+    </section>
+
+
+    <!-- FINAL -->
+    <section class="final-section reveal" id="final">
+
+      <div class="final-star">✦</div>
+
+      <div class="chapter-no">06 / THAT'S ALL</div>
+
+      <h2>
+        Anyway,<br>
+        <span>I'm sorry.</span>
+      </h2>
+
+      <button class="final-btn" onclick="showSurprise()">
+        One last thing...
+      </button>
+
+      <div id="surprise" class="surprise">
+
+        <h2>♡</h2>
+
+      </div>
+
+      <div class="signature">
+        — Your outdated coder bhai.
+      </div>
+
+    </section>
+
+  </main>
+
+
+  <footer>
+    
+  </footer>
+
+
+  <script src="script.js"></script>
+
+</body>
+</html>
