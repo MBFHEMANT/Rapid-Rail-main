@@ -74,4 +74,62 @@ let roseBusy=false;function pluckPetals(){if(roseBusy)return;roseBusy=true;const
   // A fresh, independent, unbiased 50/50 draw for every replay.
   const answer=randomInt(2)===0?'YES':'NO';petals.forEach((petal,i)=>{setTimeout(()=>{const r=petal.getBoundingClientRect(),sr=stage.getBoundingClientRect(),fall=document.createElement('i');fall.className='petal petal-falling';fall.style.left=(r.left-sr.left)+'px';fall.style.top=(r.top-sr.top)+'px';fall.style.setProperty('--drift',(randomUnit()*130-65)+'px');stage.appendChild(fall);petal.style.opacity='0';petal.style.transform+=' scale(.65)';setTimeout(()=>{petal.style.display='none';fall.remove()},1600);},i*850+250);});setTimeout(()=>{last.textContent=answer;last.classList.add('reveal');result.textContent='THE ANSWER IS…';confetti();setTimeout(()=>{result.textContent=answer+' ✦';btn.textContent='Check again';btn.disabled=false;roseBusy=false;},950);},petals.length*850+950);}
 renderInputs();window.addEventListener('resize',()=>{if(document.getElementById('bottleStage').classList.contains('active'))drawPlayers();if(document.getElementById('photoStage').classList.contains('active'))buildPhotoOrbit()});
-</script></body></html>
+</script>
+
+    <!-- ... all your existing website code and <script> tags are above this ... -->
+
+    <!-- PASTE THE NEW CODE RIGHT HERE -->
+    <style>
+      .bridge-back-btn {
+        position: fixed;
+        top: 20px;
+        right: 20px;
+        z-index: 9999;
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+        padding: 10px 18px;
+        background: rgba(15, 23, 42, 0.85);
+        color: #f8fafc;
+        text-decoration: none;
+        font-family: inherit;
+        font-size: 13px;
+        font-weight: 600;
+        letter-spacing: 0.06em;
+        text-transform: uppercase;
+        border: 1px solid rgba(255, 255, 255, 0.18);
+        border-radius: 999px;
+        backdrop-filter: blur(10px);
+        -webkit-backdrop-filter: blur(10px);
+        box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25);
+        transition: transform 0.2s ease, background 0.2s ease, border-color 0.2s ease;
+      }
+
+      .bridge-back-btn:hover {
+        transform: translateY(-2px);
+        background: rgba(30, 41, 59, 0.95);
+        border-color: rgba(255, 255, 255, 0.35);
+      }
+
+      .bridge-back-btn:active {
+        transform: scale(0.97);
+      }
+
+      @media (max-width: 600px) {
+        .bridge-back-btn {
+          top: 14px;
+          right: 14px;
+          padding: 8px 14px;
+          font-size: 11px;
+        }
+      }
+    </style>
+
+    <a href="https://mbfhemant.github.io/bdwk/links.html" class="bridge-back-btn">
+      ← Back to Bridge
+    </a>
+    <!-- END OF NEW CODE -->
+
+  </body>
+</html>
+</body></html>
